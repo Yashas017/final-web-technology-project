@@ -1,6 +1,6 @@
 # Student Marketplace
 
-Student Marketplace is a capstone-ready PHP and MySQL web application where students can register, log in, and post campus items for sale.
+Student Marketplace is a  PHP and MySQL web application where students can register, log in, and post campus items for sale.
 
 ## Features
 
